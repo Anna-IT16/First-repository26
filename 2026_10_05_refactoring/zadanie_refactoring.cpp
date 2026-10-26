@@ -1,22 +1,23 @@
 ﻿#include <iostream>
 
 int main() {
-    double a[10];
+	const int size = 10;
+    double arr[size];
 
-    for (int i = 0; i < 10; i++) {
+    for (int i = 0; i < size; i++) {
         std::cout << "Введите " << i + 1 << " -й элемент\n";
-        std::cin >> a[i];
+        std::cin >> arr[i];
     }
 
-    bool vozrastanie_posledovatelnosti = true;
-    for (int i = 0; i < 9; i++) {
-        if (a[i] > a[i + 1]) {
-         vozrastanie_posledovatelnosti = false;
+    bool is_increasing = true;
+    for (int i = 0; i < size - 1; i++) {
+        if (arr[i] > arr[i + 1]) {
+         is_increasing = false;
     	 break;
         }
     }
 
-    if (vozrastanie_posledovatelnosti) {
+    if (is_increasing) {
         std::cout << "Последовательность возрастающая";
     } else {
        std::cout << "Последовательность не возрастающая";
