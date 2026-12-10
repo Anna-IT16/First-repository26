@@ -2,12 +2,12 @@
 chcp 1251 > log
 del log
 
-set CPP_FILES="Menu.cpp"
-set EXE=Menu.exe
-set CHARSET="-finput-charset=utf-8 -fexec-charset=windows-1251"
+set CPP_FILES=main.cpp menu_function.cpp
+set EXE=main.exe
+set CHARSET=-finput-charset=utf-8 -fexec-charset=windows-1251
 
 if exist %EXE% del %EXE%
 
-g++ "%CHARSET%" "%CPP_FILES%" -o %EXE%
+g++ %CHARSET% %CPP_FILES% -o %EXE%
 
 %EXE%

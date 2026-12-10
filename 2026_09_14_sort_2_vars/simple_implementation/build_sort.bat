@@ -2,8 +2,8 @@
 chcp 1251 > log
 del log
 
-set MAIN=main.cpp
-set EXE=simple_sort_implementation.exe
+set MAIN=Sortirovka.cpp
+set EXE=Sortirovka.exe
 
 :: -fexec-charset=utf-8 в Windows не работает
 set CHARSET="-finput-charset=utf-8 -fexec-charset=windows-1251"
